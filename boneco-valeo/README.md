@@ -9,6 +9,28 @@ pressão, e depois é só colar.
 
 ## Arquivos (pasta `saida/`)
 
+### ⭐ Projetos prontos (Anycubic Slicer Next / OrcaSlicer / Bambu Studio)
+
+| arquivo | o que tem |
+|---|---|
+| **`PROJETO_pecas_coloridas.3mf`** | impressora **Kobra S1 0,4** + **10 filamentos PLA já com as cores** + **10 mesas, uma por cor**, com as peças já pintadas e deitadas para imprimir. A mesa "Dourado + texto preto" troca sozinha para o preto em 1,8 mm, e as letras da placa saem pretas. |
+| **`PROJETO_boneco_montado.3mf`** | o boneco montado e todo colorido, só para ver (não é para imprimir assim) |
+
+Ao abrir, escolha **"Abrir como projeto"**. Em cada mesa, na hora de enviar para o ACE Pro, ligue o
+filamento da mesa ao slot que tem aquela cor.
+
+| slot | cor | slot | cor |
+|---|---|---|---|
+| 1 | Verde claro | 6 | Verde escuro |
+| 2 | Branco | 7 | Dourado |
+| 3 | Preto | 8 | Transparente |
+| 4 | Azul claro | 9 | Vinho |
+| 5 | Marrom | 10 | Rosa |
+
+Para regerar: `python3 projeto_orca.py` (usa os perfis da Kobra S1 em `perfis_kobra_s1/`, tirados do OrcaSlicer).
+
+### Arquivos simples
+
 | arquivo | para que serve |
 |---|---|
 | `boneco_montado.3mf` | boneco montado, cada peça já com a cor — só para conferir |
